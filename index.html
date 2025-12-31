@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>佳颂玩具厂 - 专业毛绒玩具制造商</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-shapes" style="margin-right: 10px;"></i>
+                    佳颂<span>玩具</span>
+                </a>
+                <div class="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active" data-i18n="nav_home">首页</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">关于我们</a></li>
+                    <li><a href="products.html" data-i18n="nav_products">产品展示</a></li>
+                    <li><a href="https://shop3038bn85133b9.1688.com/" target="_blank" style="color: #FF6600; font-weight: bold;" data-i18n="nav_1688">1688店铺</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">联系我们</a></li>
+                    <li class="lang-switch">
+                        <span class="lang-btn active" onclick="changeLanguage('zh')">中</span> /
+                        <span class="lang-btn" onclick="changeLanguage('en')">EN</span> /
+                        <span class="lang-btn" onclick="changeLanguage('ko')">한</span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 data-i18n="hero_title">用心制造每一个快乐</h1>
+            <p data-i18n="hero_desc">佳颂玩具厂，专注高品质毛绒玩具定制与生产，为全球客户提供安全、可爱的玩具产品。</p>
+            <a href="https://shop3038bn85133b9.1688.com/" target="_blank" class="btn btn-1688" data-i18n="btn_visit_1688">访问1688店铺</a>
+            <a href="products.html" class="btn" data-i18n="btn_view_products">查看产品</a>
+            <a href="contact.html" class="btn btn-secondary" data-i18n="btn_contact_custom">联系定制</a>
+        </div>
+    </section>
+
+    <!-- About Snippet -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title" data-i18n="section_advantage">我们的优势</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-medal"></i></div>
+                    <h3 data-i18n="adv_quality_title">品质保证</h3>
+                    <p data-i18n="adv_quality_desc">采用环保材料，严格的质量检测流程，确保每一个玩具都安全无毒。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-industry"></i></div>
+                    <h3 data-i18n="adv_equip_title">先进设备</h3>
+                    <p data-i18n="adv_equip_desc">拥有激光下料机、电脑缝纫机等现代化生产设备，生产效率高。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+                    <h3 data-i18n="adv_custom_title">专业定制</h3>
+                    <p data-i18n="adv_custom_desc">拥有资深设计团队，支持来图来样定制，满足您的个性化需求。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="products">
+        <div class="container">
+            <h2 class="section-title" data-i18n="section_featured">热门产品</h2>
+            <div class="products-grid" id="featured-products">
+                <!-- Products will be loaded by JS -->
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="products.html" class="btn" data-i18n="btn_view_more">查看更多</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>佳颂玩具厂</h3>
+                    <p data-i18n="footer_desc">我们致力于为全球孩子和童心未泯的成人带来快乐。专业制造，品质至上。</p>
+                </div>
+                <div class="footer-col">
+                    <h3 data-i18n="footer_quick_links">快速链接</h3>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">首页</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">关于我们</a></li>
+                        <li><a href="products.html" data-i18n="nav_products">产品展示</a></li>
+                        <li><a href="https://shop3038bn85133b9.1688.com/" target="_blank" data-i18n="nav_1688">1688店铺</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 data-i18n="footer_contact">联系方式</h3>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> <span data-i18n="footer_address">中国 山东省潍坊市坊子区峡山区郑公街道后郑公一村183号</span></li>
+                        <li><i class="fa-solid fa-phone"></i> 138-xxxx-xxxx <span data-i18n="footer_phone_hint">(请查看1688店铺)</span></li>
+                        <li><i class="fa-solid fa-envelope"></i> contact@xinyangtoys.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 佳颂玩具厂. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

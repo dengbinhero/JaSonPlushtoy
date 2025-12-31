@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品展示 - 佳颂玩具厂</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-shapes" style="margin-right: 10px;"></i>
+                    佳颂<span>玩具</span>
+                </a>
+                <div class="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" data-i18n="nav_home">首页</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">关于我们</a></li>
+                    <li><a href="products.html" class="active" data-i18n="nav_products">产品展示</a></li>
+                    <li><a href="https://shop3038bn85133b9.1688.com/" target="_blank" style="color: #FF6600; font-weight: bold;" data-i18n="nav_1688">1688店铺</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">联系我们</a></li>
+                    <li class="lang-switch">
+                        <span class="lang-btn active" onclick="changeLanguage('zh')">中</span> /
+                        <span class="lang-btn" onclick="changeLanguage('en')">EN</span> /
+                        <span class="lang-btn" onclick="changeLanguage('ko')">한</span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-header" style="background-color: var(--light-bg); padding: 40px 0; text-align: center;">
+        <div class="container">
+            <h1 style="color: var(--primary-color);" data-i18n="page_products_title">产品展示</h1>
+            <p data-i18n="page_products_subtitle">创意无限 • 温暖陪伴</p>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-page">
+        <div class="container">
+            <!-- Filter/Categories (Visual only for now) -->
+            <div style="text-align: center; margin-bottom: 40px;">
+                <p style="margin-bottom: 20px; color: #666;" data-i18n="products_intro">我们的产品种类丰富，以下仅为部分展示。更多最新款式和批发价格，请访问我们的1688店铺。</p>
+                <a href="https://shop3038bn85133b9.1688.com/" target="_blank" class="btn btn-1688" style="margin-bottom: 20px; display: inline-block;" data-i18n="btn_go_1688">前往1688选购</a>
+                <br>
+                <button class="btn" style="margin: 0 5px;" data-i18n="filter_all">全部产品</button>
+                <button class="btn btn-secondary" style="margin: 0 5px; background-color: #ddd; color: #333;" data-i18n="filter_animal">动物系列</button>
+                <button class="btn btn-secondary" style="margin: 0 5px; background-color: #ddd; color: #333;" data-i18n="filter_festival">节日礼品</button>
+                <button class="btn btn-secondary" style="margin: 0 5px; background-color: #ddd; color: #333;" data-i18n="filter_custom">企业定制</button>
+            </div>
+
+            <div class="products-grid" id="products-container">
+                <!-- Products will be loaded here by JS -->
+            </div>
+            
+            <!-- Pagination (Visual) -->
+            <div style="text-align: center; margin-top: 50px;">
+                <span style="display: inline-block; padding: 10px 15px; background: var(--primary-color); color: white; border-radius: 4px; margin: 0 5px;">1</span>
+                <span style="display: inline-block; padding: 10px 15px; background: #eee; color: #333; border-radius: 4px; margin: 0 5px;">2</span>
+                <span style="display: inline-block; padding: 10px 15px; background: #eee; color: #333; border-radius: 4px; margin: 0 5px;">3</span>
+                <span style="display: inline-block; padding: 10px 15px; background: #eee; color: #333; border-radius: 4px; margin: 0 5px;">></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>佳颂玩具厂</h3>
+                    <p data-i18n="footer_desc">我们致力于为全球孩子和童心未泯的成人带来快乐。专业制造，品质至上。</p>
+                </div>
+                <div class="footer-col">
+                    <h3 data-i18n="footer_quick_links">快速链接</h3>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">首页</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">关于我们</a></li>
+                        <li><a href="products.html" data-i18n="nav_products">产品展示</a></li>
+                        <li><a href="https://shop3038bn85133b9.1688.com/" target="_blank" data-i18n="nav_1688">1688店铺</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 data-i18n="footer_contact">联系方式</h3>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> <span data-i18n="footer_address">中国 山东省潍坊市坊子区峡山区郑公街道后郑公一村183号</span></li>
+                        <li><i class="fa-solid fa-phone"></i> 138-xxxx-xxxx <span data-i18n="footer_phone_hint">(请查看1688店铺)</span></li>
+                        <li><i class="fa-solid fa-envelope"></i> contact@xinyangtoys.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 佳颂玩具厂. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.getElementById('products-container');
+            if (container && typeof products !== 'undefined') {
+                products.forEach(product => {
+                    const card = document.createElement('div');
+                    card.className = 'product-card';
+                    // Make the whole card clickable
+                    card.onclick = () => window.location.href = `product-detail.html?id=${product.id}`;
+                    card.style.cursor = 'pointer';
+                    
+                    card.innerHTML = `
+                        <div class="product-image">
+                            <img src="${product.image}" alt="${product.title}">
+                        </div>
+                        <div class="product-info">
+                            <h3>${product.title}</h3>
+                            <p>${product.price}</p>
+                        </div>
+                    `;
+                    container.appendChild(card);
+                });
+            }
+        });
+    </script>
+</body>
+</html>

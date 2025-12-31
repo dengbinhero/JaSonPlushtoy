@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我们 - 佳颂玩具厂</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-shapes" style="margin-right: 10px;"></i>
+                    佳颂<span>玩具</span>
+                </a>
+                <div class="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" data-i18n="nav_home">首页</a></li>
+                    <li><a href="about.html" class="active" data-i18n="nav_about">关于我们</a></li>
+                    <li><a href="products.html" data-i18n="nav_products">产品展示</a></li>
+                    <li><a href="https://shop3038bn85133b9.1688.com/" target="_blank" style="color: #FF6600; font-weight: bold;" data-i18n="nav_1688">1688店铺</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">联系我们</a></li>
+                    <li class="lang-switch">
+                        <span class="lang-btn active" onclick="changeLanguage('zh')">中</span> /
+                        <span class="lang-btn" onclick="changeLanguage('en')">EN</span> /
+                        <span class="lang-btn" onclick="changeLanguage('ko')">한</span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-header" style="background-color: var(--light-bg); padding: 40px 0; text-align: center;">
+        <div class="container">
+            <h1 style="color: var(--primary-color);" data-i18n="page_about_title">关于佳颂玩具厂</h1>
+            <p data-i18n="page_about_subtitle">专业 • 专注 • 专心</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-content">
+        <div class="container">
+            <div style="display: flex; gap: 40px; flex-wrap: wrap; align-items: center;">
+                <div style="flex: 1; min-width: 300px;">
+                    <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="工厂环境" style="border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                </div>
+                <div style="flex: 1; min-width: 300px;">
+                    <h2 style="margin-bottom: 20px; color: var(--primary-color);" data-i18n="about_intro_title">公司简介</h2>
+                    <p style="margin-bottom: 15px;" data-i18n="about_intro_p1">潍坊市峡山区佳颂玩具厂（佳颂玩具）位于山东省潍坊市坊子区峡山区郑公街道后郑公一村183号。作为一家专业的毛绒玩具制造商，我们致力于为全球客户提供高品质、设计新颖的毛绒玩具产品。</p>
+                    <p style="margin-bottom: 15px;" data-i18n="about_intro_p2">公司占地广阔，拥有现代化的标准厂房和舒适的办公环境。我们深知设备是品质的保障，因此引进了多条先进的生产线，包括高精度的激光下料机、自动化的电脑缝纫机、高效的充棉机以及严格的检针机等设备。这些先进的硬件设施，确保了我们能够高效、精准地完成各类复杂的订单。</p>
+                    <p data-i18n="about_intro_p3">我们的产品远销海内外，凭借优良的品质和诚信的服务，赢得了广大客户的信赖与好评。无论是企业吉祥物定制、节日礼品生产，还是外贸出口订单，佳颂玩具厂都是您值得信赖的合作伙伴。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Factory Equipment -->
+    <section class="equipment" style="background-color: var(--light-bg);">
+        <div class="container">
+            <h2 class="section-title" data-i18n="equip_section_title">厂房与设备</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-scissors"></i></div>
+                    <h3 data-i18n="equip_laser_title">激光下料</h3>
+                    <p data-i18n="equip_laser_desc">采用先进激光切割技术，裁片精准，边缘整齐，确保每一只玩偶的版型完美。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-shirt"></i></div>
+                    <h3 data-i18n="equip_sewing_title">电脑车缝</h3>
+                    <p data-i18n="equip_sewing_desc">配备多台电脑缝纫机，针脚细密均匀，做工精良，杜绝开线爆口。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-check-double"></i></div>
+                    <h3 data-i18n="equip_safety_title">安全检测</h3>
+                    <p data-i18n="equip_safety_desc">所有产品出厂前均经过检针机严格扫描，确保无断针等金属残留，呵护儿童安全。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>佳颂玩具厂</h3>
+                    <p data-i18n="footer_desc">我们致力于为全球孩子和童心未泯的成人带来快乐。专业制造，品质至上。</p>
+                </div>
+                <div class="footer-col">
+                    <h3 data-i18n="footer_quick_links">快速链接</h3>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">首页</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">关于我们</a></li>
+                        <li><a href="products.html" data-i18n="nav_products">产品展示</a></li>
+                        <li><a href="https://shop3038bn85133b9.1688.com/" target="_blank" data-i18n="nav_1688">1688店铺</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 data-i18n="footer_contact">联系方式</h3>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> <span data-i18n="footer_address">中国 山东省潍坊市坊子区峡山区郑公街道后郑公一村183号</span></li>
+                        <li><i class="fa-solid fa-phone"></i> 138-xxxx-xxxx <span data-i18n="footer_phone_hint">(请查看1688店铺)</span></li>
+                        <li><i class="fa-solid fa-envelope"></i> contact@xinyangtoys.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 佳颂玩具厂. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
